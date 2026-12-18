@@ -4,9 +4,9 @@
 
 Autore: **Giacomo Lensi** · versione 1.0.0 · progetto finale di un corso di cybersecurity
 
-> **Questa è la presentazione del progetto, non il codice sorgente.** Il codice è in un repository
-> privato ed è disponibile su richiesta a docenti, aziende e selezionatori: vedi [Contatti](#contatti).
-> © 2026 Giacomo Lensi. Tutti i diritti riservati.
+> **Questa è la presentazione del progetto.** Il codice sorgente è consultabile in
+> [nis-sentinel](https://github.com/lensigiacomo-lab/nis-sentinel), ma non è open source: ogni uso
+> richiede il consenso scritto dell'autore. © 2026 Giacomo Lensi. Tutti i diritti riservati.
 
 ![Verifica di conformità per normativa](img/conformita.png)
 
@@ -147,7 +147,7 @@ L'accesso non autorizzato a un sistema informatico è reato (artt. 615-ter e 615
 
 ## Contatti
 
-Per una dimostrazione, per accedere al codice o per una licenza d'uso:
+Per una dimostrazione o per una licenza d'uso:
 [github.com/lensigiacomo-lab](https://github.com/lensigiacomo-lab).
 
 ## Diritti
